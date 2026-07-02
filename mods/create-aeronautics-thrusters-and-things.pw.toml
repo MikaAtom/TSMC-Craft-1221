@@ -1,13 +1,13 @@
-name = "Create Aeronautics: Gadgets & Gizmos"
-filename = "createthrusters-bundled-V0.1.19.jar"
+name = "Create Aeronautics: Gadgets & Gizmos (Formerly Thrusters&Things)"
+filename = "createthrusters-bundled-V1.0.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Sza3GgEL/versions/Z7573bkG/createthrusters-bundled-V0.1.19.jar"
-hash-format = "sha512"
-hash = "49550cf3befca1d1375a6b7af247056818d051a3ace3c110c3b83a5e7c71084a4831e5c32e22cf1c8e9e26d6d38ca1b357b21250e5e96111b451358146ab9f6a"
+hash-format = "sha1"
+hash = "46b84bde47a6429d2915da435e7863d9c1cb52f5"
+mode = "metadata:curseforge"
 
 [update]
-[update.modrinth]
-mod-id = "Sza3GgEL"
-version = "Z7573bkG"
+[update.curseforge]
+file-id = 8355319
+project-id = 1537945
