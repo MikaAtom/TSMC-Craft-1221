@@ -971,6 +971,11 @@ hash = "3f552bbdc42f07fd7d5695ced1d27d774af63cff5460be45817939e5f8e4f9de"
 metafile = true
 
 [[files]]
+file = "mods/sizeshiftingpotions.pw.toml"
+hash = "86e5d34deddb681e5ea207389b3775b386c9ae4108d623641cf690f94c86bfdd"
+metafile = true
+
+[[files]]
 file = "mods/skinrestorer.pw.toml"
 hash = "5701a4eb9887a6357f944647e1a5e0f09cb895a36b4b299e6450685e026391fc"
 metafile = true
