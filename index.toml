@@ -886,6 +886,11 @@ hash = "79ac35ba2d4a1ae04f92db5c3b10821970dde8153d7877566eef2ed7e650146b"
 metafile = true
 
 [[files]]
+file = "mods/quick-skin.pw.toml"
+hash = "775e608c6ffb746c27a60f4743f8e285f51939b1b46e5a1dafd9555646b89433"
+metafile = true
+
+[[files]]
 file = "mods/reeses-sodium-options.pw.toml"
 hash = "723e363273ff9fea18f1d2cf0b2d469901f9c4a1f1ffdd8093fa435451deef95"
 metafile = true
