@@ -281,6 +281,11 @@ hash = "61afa588fd3156a29418aef463c527308b014e72d86b5ca7c03f2f28973ca27a"
 metafile = true
 
 [[files]]
+file = "mods/create-copyfoxes.pw.toml"
+hash = "f90f6c21f48c81b5677e330f9dd12a60ff34054b41d7321fd4497e0a73c20289"
+metafile = true
+
+[[files]]
 file = "mods/create-deep-seas.pw.toml"
 hash = "404db1758af44123b89cbf6e2ffdf4a5cf11b708be665f48657ff40735723152"
 metafile = true
