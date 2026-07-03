@@ -726,11 +726,6 @@ hash = "51e129832b04acd57da470fc41725bad5e101b6a6b1d4901fd8ea7a92b14e13d"
 metafile = true
 
 [[files]]
-file = "mods/lithostitched.pw.toml"
-hash = "b26f156be8a05063a0b08cb1afe7c76d392db90a9544f0500bd5c8821196bbe8"
-metafile = true
-
-[[files]]
 file = "mods/lost-cities-modern-tweaks.pw.toml"
 hash = "0779e2405e5e6803f4855ae2059f3fa8181b074dc06972357ebdf9787a3e6901"
 metafile = true
@@ -1053,11 +1048,6 @@ metafile = true
 [[files]]
 file = "mods/tax-free-levels.pw.toml"
 hash = "5b9f71bc9ae06fe7736cc500086ce29f87bf4414134133626e2b89462ee35767"
-metafile = true
-
-[[files]]
-file = "mods/tectonic.pw.toml"
-hash = "fef2f8085bbdf6d398b02c87225ad9ccf9cc5d71edde13cd18e12a154764c84e"
 metafile = true
 
 [[files]]
