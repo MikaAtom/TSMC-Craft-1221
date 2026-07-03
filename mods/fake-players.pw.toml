@@ -1,0 +1,13 @@
+name = "Fake Players"
+filename = "players-forge-1.21.1-2.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1RSY6DQH/versions/v52LEIbU/players-forge-1.21.1-2.1.1.jar"
+hash-format = "sha512"
+hash = "d623b4c4e2399ad93eae1d00b2fde0a078aa35ba7fc9d84771e1f20bb7e9e0fb07bc62ad8a55b6928fd15c5484de9ee78ac808e99d546fbe6e7f4f3c8462c453"
+
+[update]
+[update.modrinth]
+mod-id = "1RSY6DQH"
+version = "v52LEIbU"
