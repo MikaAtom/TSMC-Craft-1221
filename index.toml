@@ -336,6 +336,11 @@ hash = "c24712eb82bb29d7ed210d7bc175baeb3b022c3b365b2dd0275c25f690e98f52"
 metafile = true
 
 [[files]]
+file = "mods/create-railways-navigator.pw.toml"
+hash = "572ec7a57be68aa913863f4fa3be7208ae3dbb846043f3c5890a290976b41f90"
+metafile = true
+
+[[files]]
 file = "mods/create-structures-arise.pw.toml"
 hash = "bd48df02197c531fc58f203c2b6616f8327f5c18208414060e24b12e93c8afe0"
 metafile = true
@@ -558,6 +563,11 @@ metafile = true
 [[files]]
 file = "mods/fixed-anvil-repair-cost.pw.toml"
 hash = "12e1f29bb1c44e639e5ddc02d192ad19530a5cf9bf747f470e71a59b03f7fc9f"
+metafile = true
+
+[[files]]
+file = "mods/flowing-fluids.pw.toml"
+hash = "848ba3d5c40903b190d9fc2f92d7369a76e73cf8881b882787d28e7bde3ac637"
 metafile = true
 
 [[files]]
@@ -888,6 +898,11 @@ metafile = true
 [[files]]
 file = "mods/quick-skin.pw.toml"
 hash = "775e608c6ffb746c27a60f4743f8e285f51939b1b46e5a1dafd9555646b89433"
+metafile = true
+
+[[files]]
+file = "mods/reconstructed-wands.pw.toml"
+hash = "59226821b9e7d45259019ee822a4480c0edd3b3c7f067b17767a035ebb71529a"
 metafile = true
 
 [[files]]
