@@ -566,11 +566,6 @@ hash = "12e1f29bb1c44e639e5ddc02d192ad19530a5cf9bf747f470e71a59b03f7fc9f"
 metafile = true
 
 [[files]]
-file = "mods/flowing-fluids.pw.toml"
-hash = "848ba3d5c40903b190d9fc2f92d7369a76e73cf8881b882787d28e7bde3ac637"
-metafile = true
-
-[[files]]
 file = "mods/forgeendertech.pw.toml"
 hash = "9ca0c14ec48bcbf4224a9b21fc50f361bbe668311664b1c4eebb3b4a3e4bb576"
 metafile = true
