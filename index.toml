@@ -46,6 +46,11 @@ hash = "7fd99e9561534a62906b7692b6de79d947c36687490d7a8aee5c51d06f85ee12"
 metafile = true
 
 [[files]]
+file = "mods/ako-prism-installer.pw.toml"
+hash = "4851251dce3e39cd75099fe806cb6e6a7c80ff3cddb2a1a9c0801832459dc81d"
+metafile = true
+
+[[files]]
 file = "mods/alexs-mobs(1.21.1).pw.toml"
 hash = "fb53bc6c0d543cd7e88a5faba1e3235dca6c556e0cf8c1a534bbdec581c3c2f8"
 metafile = true
