@@ -47,7 +47,7 @@ metafile = true
 
 [[files]]
 file = "mods/ako-prism-installer.pw.toml"
-hash = "4851251dce3e39cd75099fe806cb6e6a7c80ff3cddb2a1a9c0801832459dc81d"
+hash = "41bd57a21dc1230c72d0e2e109f11f8c6bd16a7739143775b8d581474a94e84a"
 metafile = true
 
 [[files]]
@@ -733,6 +733,11 @@ metafile = true
 [[files]]
 file = "mods/lithium.pw.toml"
 hash = "51e129832b04acd57da470fc41725bad5e101b6a6b1d4901fd8ea7a92b14e13d"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "d861a4b77637037223df80e52f66b1286e8ec8c9a2430ad27b356971cf0d9f17"
 metafile = true
 
 [[files]]
