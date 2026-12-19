@@ -1,8 +1,8 @@
 name = "Ako Prism Installer"
-filename = "ako-prism-installer-1.21.1-1.0.1.jar"
+filename = "ako-prism-installer-1.21.1-1.0.2.jar"
 side = "client"
 
 [download]
-url = "https://mikaatom.github.io/TSMC-Craft-1221/files/ako-prism-installer-1.21.1-1.0.1.jar"
+url = "https://mikaatom.github.io/TSMC-Craft-1221/files/ako-prism-installer-1.21.1-1.0.2.jar"
 hash-format = "sha256"
-hash = "ddbf4c0944901169043de83983a9701b6e415dabaa0d332ac7a7620260c7af37"
+hash = "86951e49100ae01889712bed3fd23ebeeaab01b51d3b31beb19551d13547b0ce"

@@ -47,7 +47,7 @@ metafile = true
 
 [[files]]
 file = "mods/ako-prism-installer.pw.toml"
-hash = "41bd57a21dc1230c72d0e2e109f11f8c6bd16a7739143775b8d581474a94e84a"
+hash = "575c7093b9847806acbd6334f34259153ac0e97ca471d54eb7af4f3dfeda2209"
 metafile = true
 
 [[files]]
